@@ -1,1 +1,1 @@
-Welcome to the CppLibrary wiki!
+Описание OWNI библиотеки C++
